@@ -58,3 +58,8 @@ python tests_verify.py
 - `fig3_multiscene_heatmap.png` — 6×7 multi-scene BD-Rate fargekart og kjøretid vs. kompresjonsgevinst
 - `fig4_breakdown_and_visual.png` — Bitstrøm-dekomponering, kvalitetsskalering (`Q=20/50/85`) og visuell rekonstruksjon med CfL-kart
 - `benchmark_summary.csv` & `benchmark_results.json` — Eksakte tall fra siste kjøring
+
+## IEEE-artikkel
+
+- **PDF (9 sider, 2 kolonner, forfatter: Gemini, AI made by Google):** [IEEE Research Paper - RDOQ, CfL, and Unified CABAC for Quadtree-Intra Arithmetic JPEG.pdf](IEEE%20Research%20Paper%20-%20RDOQ,%20CfL,%20and%20Unified%20CABAC%20for%20Quadtree-Intra%20Arithmetic%20JPEG.pdf)
+- **Typst-kildekode og publikasjonsfigurer:** [`paper/IEEE_RDOQ_CfL_CABAC_Quadtree_Intra_JPEG.typ`](paper/IEEE_RDOQ_CfL_CABAC_Quadtree_Intra_JPEG.typ) & [`paper/build_paper_assets.py`](paper/build_paper_assets.py)
