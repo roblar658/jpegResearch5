@@ -1,0 +1,9 @@
+combo,use_rdoq,use_cfl,use_cabac,label,quality,total_bytes,bpp,compression_ratio,psnr_db,delta_bytes_vs_000_pct,image_bd_rate_vs_000_pct,mean_6scene_bd_rate_vs_000_pct,header_bytes,split_bytes,mode_cfl_bytes,coeff_bytes,zero_block_pct,cfl_block_pct,encode_ms,decode_ms,roundtrip_ok
+000,False,False,False,Baseline (QT+Intra+Arith.),50,3014,0.367920,65.2316,27.0879,0.0000,0.0000,0.0000,135,75.00,252.00,2552.00,37.02,0.00,20.734,39.059,True
+100,True,False,False,+A: RDOQ,50,2716,0.331543,72.3888,26.9224,-9.8872,-6.7277,-8.0097,135,72.00,243.00,2266.00,38.76,0.00,19.194,35.401,True
+010,False,True,False,+B: Chroma-from-Luma (CfL),50,2873,0.350708,68.4330,27.5421,-4.6782,-15.9305,-21.6459,135,71.00,264.00,2403.00,35.62,34.62,22.415,39.532,True
+001,False,False,True,+C: Enhetlig CABAC,50,2523,0.307983,77.9263,27.0879,-16.2906,-18.0293,-16.8052,19,57.52,241.60,2204.88,37.02,0.00,28.821,52.484,True
+110,True,True,False,+A+B: RDOQ + CfL,50,2574,0.314209,76.3823,27.4258,-14.5985,-19.3448,-27.8115,135,68.00,252.00,2119.00,39.33,36.59,17.425,34.663,True
+101,True,False,True,+A+C: RDOQ + CABAC,50,2271,0.277222,86.5733,26.9224,-24.6516,-24.0234,-23.8879,19,52.01,232.19,1967.80,38.76,0.00,23.791,46.263,True
+011,False,True,True,+B+C: CfL + CABAC,50,2425,0.296021,81.0755,27.5421,-19.5421,-31.4823,-35.2619,19,51.39,262.19,2092.42,35.62,34.62,28.464,49.421,True
+111,True,True,True,+A+B+C: RDOQ + CfL + CABAC,50,2149,0.262329,91.4881,27.4258,-28.6994,-35.0170,-40.9885,19,47.27,246.13,1836.60,39.33,36.59,24.737,47.805,True
