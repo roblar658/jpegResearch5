@@ -21,6 +21,12 @@ Selvstendig program som bygger videre på **Kvadtre (4×4–32×32) + 8-modus In
 
 ### Visualiseringer
 
+<img width="948" height="530" alt="image" src="https://github.com/user-attachments/assets/4339259a-d22c-4da4-8976-c9a8d9aa7517" />
+<img width="946" height="545" alt="image" src="https://github.com/user-attachments/assets/88c9f91a-e784-486e-8089-6ba20233de9b" />
+<img width="948" height="529" alt="image" src="https://github.com/user-attachments/assets/b89271e7-8504-41ce-bce5-0225c2312149" />
+<img width="950" height="535" alt="image" src="https://github.com/user-attachments/assets/d815c0b0-fb38-4d66-8c4b-37a43a3ebc1d" />
+<img width="949" height="536" alt="image" src="https://github.com/user-attachments/assets/8b39e54f-91c9-413d-8811-91459f66a045" />
+
 ![Oversikt over alle 8 kombinasjoner](fig1_combinations_overview.png)
 ![RD-kurver og 2^3 faktoriell analyse](fig2_rd_curves_and_factorial.png)
 ![Multi-scene fargekart og hastighet](fig3_multiscene_heatmap.png)
